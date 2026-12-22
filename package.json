@@ -13,7 +13,7 @@
     "next": "^16.3.6",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "@shopevy/storefront-core": "5.0.0-dev.239"
+    "@shopevy/storefront-core": "5.0.0-dev.253"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",
